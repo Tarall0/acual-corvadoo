@@ -1,5 +1,5 @@
 const bannedwords = ["Dio can", "diocan", "dio can", "porcodio", "dio cane", "diocane", "cristo infame", "porcoddio", "dio infame", "porvocdio", "porc@ di@", "porco dio"];
-const workwords = ["WF","adjustments","HR", "hr", "host", "dss", "R2", "NPS", "CLS", "detractor", "chromebox", "guest", "QA", "TL", "team leader", "TC", "Team coordinator", "OM","operation manager", "frattini", "phrattiny", "fratini", "vincent", "atrium", "debora", "deborah", "foundever", "sitel"]; 
+const workwords = ["WF","adjustments","HR", "hr", "chromebox"]; 
 const whitewords = ["wtf"]; // to implement a word whitelisting system where certain words are allowed even if they match the banned word pattern to reduces false positive intervention
 
 const responses = [
